@@ -1,0 +1,32 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "1. Simular (pasta exemplo)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/organizador.py",
+      "args": ["exemplo"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "2. Aplicar (pasta exemplo)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/organizador.py",
+      "args": ["exemplo", "--aplicar"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "3. Desfazer (pasta exemplo)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/organizador.py",
+      "args": ["exemplo", "--desfazer"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
